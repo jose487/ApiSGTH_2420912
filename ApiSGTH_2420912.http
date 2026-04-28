@@ -1,0 +1,6 @@
+@ApiSGTH_2420912_HostAddress = http://localhost:5150
+
+GET {{ApiSGTH_2420912_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
